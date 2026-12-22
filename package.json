@@ -2,6 +2,7 @@
   "name": "it-academy",
   "version": "1.0.0",
   "private": true,
+  "homepage": "https://nastiaperepelytsina.github.io/Project_react/",
   "type": "module",
   "scripts": {
     "dev": "vite",
