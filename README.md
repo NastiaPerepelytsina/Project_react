@@ -1,27 +1,19 @@
 # IT Academy
 
-Адаптивный сайт IT Academy на React, Vite и React Router.
+Responsive IT Academy website built with React, Vite, and React Router.
 
-## Локальный запуск
+Running locally
+Requires Node.js 20 or later.
 
-Требуется Node.js 20 или новее.
-
-```bash
 npm ci
 npm run dev
-```
+To test the production build locally:
 
-Проверить production-сборку локально:
-
-```bash
 npm run build
 npm run preview
-```
+Deploying to GitHub Pages
+In your repository, go to Settings → Pages and select "GitHub Actions" under the "Build and deployment" section. Then, push your project to the `master` branch. The workflow defined in `.github/workflows/deploy.yml` will build the site and deploy it to GitHub Pages.
 
-## Публикация на GitHub Pages
+The workflow automatically sets the base path based on the repository name (including its original casing). For a user site (e.g., `username.github.io`), change the path to `/` in the "Set Pages base path" step within the `.github/workflows/deploy.yml` file.
 
-В репозитории откройте **Settings → Pages** и выберите **GitHub Actions** в разделе **Build and deployment**. Затем отправьте проект в ветку `master`. Workflow `.github/workflows/deploy.yml` соберёт сайт и опубликует его на GitHub Pages.
-
-Workflow автоматически задаёт путь по имени репозитория, включая регистр букв. Для сайта пользователя вида `username.github.io` укажите `/` вместо автоматического пути в шаге `Set Pages base path` файла `.github/workflows/deploy.yml`.
-
-Внутренняя навигация использует hash-маршруты, поэтому страницы можно открывать по ссылкам и обновлять без ошибки 404 на GitHub Pages.
+Internal navigation uses hash-based routing, which ensures that pages can be accessed via direct links and refreshed without triggering 404 errors on GitHub Pages.
