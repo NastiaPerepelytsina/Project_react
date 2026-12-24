@@ -2,7 +2,7 @@
 
 Responsive IT Academy website built with React, Vite, and React Router.
 
-Running locally
+##`Running locally`
 Requires Node.js 20 or later.
 
 npm ci
